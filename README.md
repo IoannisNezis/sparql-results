@@ -224,6 +224,7 @@ switched on and off on its own, and `enabled: false` starts it switched off:
 | `rasterfield` | string  | Variable holding the raster-metadata subject.                               |
 | `toggle`      | string  | `checkbox` (switched on/off on its own) or `radio` (default, exclusive).    |
 | `enabled`     | boolean | Whether a `checkbox` layer starts switched on (default `true`).             |
+| `distinct`    | boolean | Show each geometry only once, with the first of its result rows (default `false`). |
 | `group`       | string  | Layer-switcher tab to list the layer under; ungrouped layers share one.     |
 | `rasterw`     | integer | Raster cell width in web-mercator pseudometers (default `10`).              |
 | `rasterh`     | integer | Raster cell height in web-mercator pseudometers (default `10`).             |
