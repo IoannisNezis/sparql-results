@@ -64,6 +64,8 @@ export interface PetrimapsLayer {
   toggle?: PetrimapsToggle;
   /** Whether a `checkbox` layer starts switched on (petrimaps default: true). */
   enabled?: boolean;
+  /** Show each geometry only once, with the first of its result rows (petrimaps default: false). */
+  distinct?: boolean;
   /** Layer-switcher tab the layer is listed under; ungrouped layers share a default tab. */
   group?: string;
   /** Raster cell width in web-mercator pseudometers (petrimaps default: 10). */

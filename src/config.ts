@@ -234,6 +234,7 @@ function validateLayer(entry: unknown): PetrimapsLayer | string {
       "rasterfield",
       "toggle",
       "enabled",
+      "distinct",
       "group",
       "rasterw",
       "rasterh",
@@ -283,6 +284,13 @@ function validateLayer(entry: unknown): PetrimapsLayer | string {
       return '"enabled" must be true or false';
     }
     layer.enabled = entry.enabled;
+  }
+
+  if (entry.distinct !== undefined) {
+    if (typeof entry.distinct !== "boolean") {
+      return '"distinct" must be true or false';
+    }
+    layer.distinct = entry.distinct;
   }
 
   for (const field of ["linew", "pointradius"] as const) {
